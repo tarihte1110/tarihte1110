@@ -1,21 +1,33 @@
-
-<h1 align="center">Hi 👋, I'm Yusuf</h1>
-<h3 align="center">A passionate developer from Türkiye</h3>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/yusuf-uygur-30b035246" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yusuf-uygur-30b035246" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/20863836" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="20863836" height="30" width="40" /></a>
-<a href="https://kaggle.com/yusufuygur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="yusufuygur" height="30" width="40" /></a>
-<a href="https://medium.com/@tarihte1110" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@tarihte1110" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/tarihte1110" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="tarihte1110" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tarihte1110&show_icons=true&locale=en&layout=compact" alt="tarihte1110" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tarihte1110&show_icons=true&locale=en" alt="tarihte1110" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tarihte1110&" alt="tarihte1110" /></p>
+Yusuf Uygur
+Junior AI Engineer · LLM agents, RAG and MCP · Türkiye
+Software Engineering graduate (Fırat University, 2026). I build LLM applications in Python and measure how well they work. Before focusing on generative AI, I completed two internships at İhlas Holding (7 months in total), working with data, databases and image processing.
+Open to Junior AI Engineer roles · LinkedIn
+Featured projects
+mcp-root-cause-detective
+An MCP server that turns raw application, Docker and Kubernetes logs into a compact root-cause report for coding agents, with secrets redacted.
+Cuts ~66,000 log tokens to ~3,200–5,400 in a 3,000-line synthetic benchmark
+Finds the true root cause in the top 3 hypotheses in 6 of 6 benchmark scenarios, and first in 4 of 6
+Tested in CI on Linux and Windows, Python 3.10–3.12
+`Python` `MCP` `Drain` `Docker` `GitHub Actions`
+PharmaTrace
+A RAG system that answers questions about official Turkish drug leaflets and cites its sources.
+Indexes 3,948 drugs as 206,335 chunks
+Combines dense and BM25 search with Reciprocal Rank Fusion
+Evaluated on a 19-question golden set covering clinical, out-of-scope and unanswerable questions
+`FastAPI` `LangGraph` `Qdrant` `Redis` `React` `TypeScript`
+Self-Healing Data Analyst
+A LangGraph agent that answers natural-language questions about CSV, SQLite and DuckDB data by writing and running code. When the code fails, it uses the error to fix it.
+Scans generated code with an AST check, then runs it in a separate process with a timeout
+Tracks token usage for every run
+`Python` `LangGraph` `DuckDB` `pytest`
+Other work
+LGS question generator: team project for generating Turkish exam questions with RAG and a QLoRA fine-tuned Qwen 2.5 32B
+newscast_ai: news analysis and headline suggestions for Turkish editors
+bitki_tanima_mobil: on-device recognition of 86 plant species in React Native
+Tech stack
+Area	Tools
+LLM applications	LangGraph, LangChain, MCP, RAG, prompt and output evaluation
+Machine learning	PyTorch, Transformers, QLoRA
+Search and data	Qdrant, FAISS, ChromaDB, Redis, DuckDB, SQL
+Backend and tooling	Python, FastAPI, Docker, GitHub Actions, pytest
+Frontend	React, TypeScript
